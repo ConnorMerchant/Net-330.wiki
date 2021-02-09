@@ -1,4 +1,4 @@
--exit
+- exit
 This command is self explanatory 
 
 - enable 
