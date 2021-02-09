@@ -13,3 +13,9 @@ allows you to adjust a specific interface to access this it will look something 
 - vlan database
 
 this command allows you to add and adjust vlans 
+
+- Help full commands to improve efficiency 
+
+Adjusting multiple interfaces at once.
+
+(config)interface range FastEthernet 0/x-y (x-y = the ports that will be adjusted)
